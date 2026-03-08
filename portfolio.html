@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritika | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    scroll-behavior:smooth;
+    background:#f5f7fa;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:#111;
+    padding:15px;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00adb5;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:100px 20px;
+    min-height:100vh;
+}
+
+#home{
+    background:linear-gradient(135deg,#00adb5,#393e46);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+#home h1{
+    font-size:40px;
+}
+
+#home p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* ===== ABOUT ===== */
+#about{
+    background:white;
+    text-align:center;
+}
+
+/* ===== SKILLS ===== */
+#skills{
+    background:#eeeeee;
+}
+
+.skill-box{
+    background:#111;
+    color:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    background:#00adb5;
+}
+
+/* ===== PROJECTS ===== */
+#projects{
+    background:white;
+}
+
+.project-card{
+    background:#f0f0f0;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:scale(1.03);
+    background:#00adb5;
+    color:white;
+}
+
+/* ===== RESUME ===== */
+#resume{
+    background:#eeeeee;
+    text-align:center;
+}
+
+.resume-btn{
+    padding:10px 20px;
+    background:#111;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:#00adb5;
+}
+
+/* ===== CONTACT ===== */
+#contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+@media(max-width:600px){
+    nav ul{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <h1>Hello, I'm Ritika Prajapati</h1>
+    <p>B.Tech CSE (AI & ML) Student | Web Developer</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about Artificial Intelligence, Machine Learning and Web Development.
+    I love building responsive and creative frontend projects.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-box">HTML</div>
+    <div class="skill-box">CSS</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">Python</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+        <h3>Image Gallery</h3>
+        <p>Responsive gallery with lightbox and filters.</p>
+    </div>
+    <div class="project-card">
+        <h3>Calculator App</h3>
+        <p>Basic calculator with keyboard support.</p>
+    </div>
+</section>
+
+<section id="resume">
+    <h2>My Resume</h2>
+    <button class="resume-btn" onclick="alert('Upload your resume PDF here!')">
+        Download Resume
+    </button>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: ritika@email.com</p>
+    <p>LinkedIn: linkedin.com/in/ritika</p>
+</section>
+
+</body>
+</html>
